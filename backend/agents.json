@@ -1,0 +1,29 @@
+[
+  {
+    "id": "sales-assistant",
+    "name": "Sales Assistant",
+    "details": "Helps with pricing, packaging, and product recommendations.",
+    "endpoint": "http://localhost:8101/chat",
+    "required_roles": ["agent:sales"],
+    "forward_user_token": true,
+    "timeout_seconds": 30
+  },
+  {
+    "id": "support-assistant",
+    "name": "Support Assistant",
+    "details": "Answers troubleshooting and onboarding questions.",
+    "endpoint": "http://localhost:8102/chat",
+    "required_roles": ["agent:support"],
+    "forward_user_token": true,
+    "timeout_seconds": 30
+  },
+  {
+    "id": "public-faq",
+    "name": "Public FAQ Agent",
+    "details": "General questions with no extra agent role requirement.",
+    "endpoint": "http://localhost:8103/chat",
+    "required_roles": [],
+    "forward_user_token": true,
+    "timeout_seconds": 30
+  }
+]

@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Agent Marketplace</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <h1>Agent Marketplace</h1>
+      <div class="topbar-actions">
+        <span id="user-info"></span>
+        <button id="logout-btn" class="btn secondary">Logout</button>
+      </div>
+    </header>
+
+    <main class="layout">
+      <section class="agents-panel">
+        <h2>Available Agents</h2>
+        <div id="agents-grid" class="agents-grid"></div>
+      </section>
+
+      <section class="chat-panel">
+        <h2 id="chat-title">Select an agent</h2>
+        <div id="chat-log" class="chat-log"></div>
+        <form id="chat-form" class="chat-form">
+          <input id="chat-input" type="text" placeholder="Type a message..." autocomplete="off" />
+          <button type="submit" class="btn primary">Send</button>
+        </form>
+      </section>
+    </main>
+
+    <script src="./config.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/keycloak-js@25.0.6/dist/keycloak.min.js"></script>
+    <script src="./app.js"></script>
+  </body>
+</html>
